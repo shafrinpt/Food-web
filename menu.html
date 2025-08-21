@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Hub</title>
+    <link rel="stylesheet" href="CSS/menu.css">
+</head>
+<body>
+   <div class="main-container">
+    <nav class="nav-container">
+        <div class="header">
+         <a href="Index.html"><img class="logo" src="Img/logo-img.jpg" width="40px" height="40px" alt=""> </a>  
+         <a class="menu" href="Index.html">Home</a>
+         <a class="menu" href="menu.html">Menu</a>
+         <a href="dashbord.html" class="button">Add Food</a>
+        </div>
+        
+    </nav>
+
+    <div class="session-two">
+      <h1>Explore Menu</h1>
+      <div class="search-bar">
+        <input type="text" id="search-bar" placeholder="Search for a dish...">
+       <svg class="search-icon"  xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 23 23" strokeWidth={1.5} stroke="currentColor" className="size-6">
+        <path strokeLinecap="round" strokeLinejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+      </svg>
+          
+    
+      </div>
+    
+
+  <div class="filter-session">
+    <select id="categoryFilter">
+      <option value="">All Categories</option>
+      <option value="Italian">Italian</option>
+      <option value="Indian">Indian</option>
+      <option value="Japanese">Japanese</option>
+      <option value="chainies">chainies</option>
+      <option value="Arabic">Arabic</option>
+    </select>
+
+    <select id="priceFilter">
+      <option value="">All Prices</option>
+      <option value="0-13">$0 - $13</option>
+      <option value="13-22">$13 - $22</option>
+      <option value="22-30">$22 - $30</option>
+    </select>
+
+    <select id="ratingFilter">
+      <option value="">All Ratings</option>
+      <option value="4.5">4.5 & above</option>
+      <option value="4">4.0 & above</option>
+      <option value="3.5">3.5 & above</option>
+    </select>
+
+    <select id="sortBy">
+      <option value="newest">Newest</option>
+      <option value="lowPrice">Lowest Price</option>
+      <option value="highPrice">Highest Price</option>
+    </select>
+
+  </div>
+
+  <div id="item-session">
+    </div>
+</div>
+
+
+</div>
+   
+<script type="module" src="JAVASCRIPT/menu.js"></script>
+</body>
+</html>

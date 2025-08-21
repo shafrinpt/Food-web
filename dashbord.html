@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Hub</title>
+    <link rel="stylesheet" href="CSS/dashbord.css">
+</head>
+<body>
+   <div class="main-container">
+    <nav class="nav-container">
+        <div class="header">
+            <a href="Index.html"><img class="logo" src="Img/logo-img.jpg" width="40px" height="40px" alt=""> </a>  
+           
+            <a class="menu" href="Index.html">Home</a>
+            <a class="menu" href="menu.html">Menu</a>
+            <a href="dashbord.html" class="button">Add Food</a>
+        </div>
+       
+    </nav>
+<div class="form-container">
+    
+ <form  id="form-session" action="">
+    <h1>Create a Dish</h1>
+    <div>
+    <label class="form-items" for="foodName">Food Name:</label>
+    <input id="foodName"  type="text" placeholder="Food Name" required>
+</div>
+    <div>
+    <label class="form-items" for="category">Category:</label>
+    <select   name="category" id="category" required>
+        <option value="">--Select Category--</option>
+        <option value="Indian">Indian</option>
+        <option value="Italian">Italian</option>
+        <option value="Japanese">Japanese</option>
+      <option value="chainies">chainies</option>
+      <option value="Arabic">Arabic</option>
+    </select>
+</div>
+    <div>
+    <label class="form-items" for="price">Price ($):</label>
+    <input type="number" id="price" name="price" placeholder="Enter the price of the item..." required >
+  </div>
+  <div>
+    <label class="form-items" for="discription">Description</label>
+   <textarea name="discription" id="description" placeholder="discribe the dish....!" rows="4"></textarea>
+</div>
+<div>
+   <label class="form-items" for="image">Food Image:</label>
+   <input type="file" id="image" name="image" accept="image/*" required>
+</div>
+   <button class="form-btn" type="submit">Add Food</button>
+ </form>
+</div>
+<h1 class="mini-head">New Items Added</h1>
+<div id="food-list"></div>
+
+</div>
+   
+<script type="module" src="JAVASCRIPT/dashbord.js"></script>
+</body>
+</html>
